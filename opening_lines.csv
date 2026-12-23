@@ -1,221 +1,123 @@
 Team,Opening_Line,Recorded_At,Sport
-Toronto Raptors,1.5,2026-12-22 14:45:22,basketball_nba
-Washington Wizards,-1.5,2026-12-22 14:45:22,basketball_nba
-Detroit Pistons,1.5,2026-12-22 14:45:22,basketball_nba
-Oklahoma City Thunder,-1.5,2026-12-22 14:45:22,basketball_nba
-Dallas Mavericks,3.5,2026-12-22 14:45:22,basketball_nba
-Golden State Warriors,-3.5,2026-12-22 14:45:22,basketball_nba
-New York Knicks,1.5,2026-12-22 14:45:22,basketball_nba
-San Antonio Spurs,-1.5,2026-12-22 14:45:22,basketball_nba
-Boston Celtics,-6.5,2026-12-22 14:45:22,basketball_nba
-Miami Heat,6.5,2026-12-22 14:45:22,basketball_nba
-Los Angeles Lakers,-7.5,2026-12-22 14:45:22,basketball_nba
-Philadelphia 76ers,7.5,2026-12-22 14:45:22,basketball_nba
-Minnesota Timberwolves,-4.5,2026-12-22 14:45:22,basketball_nba
-Oklahoma City Thunder,4.5,2026-12-22 14:45:22,basketball_nba
-Denver Nuggets,1.5,2026-12-22 14:45:22,basketball_nba
-Golden State Warriors,-1.5,2026-12-22 14:45:22,basketball_nba
-Charleston Southern Buccaneers,4.5,2026-12-22 14:45:22,basketball_ncaab
-IUPUI Jaguars,-4.5,2026-12-22 14:45:22,basketball_ncaab
-Coastal Carolina Chanticleers,7.5,2026-12-22 14:45:22,basketball_ncaab
-William & Mary Tribe,-7.5,2026-12-22 14:45:22,basketball_ncaab
-Tulane Green Wave,9.5,2026-12-22 14:45:22,basketball_ncaab
-Western Kentucky Hilltoppers,-9.5,2026-12-22 14:45:22,basketball_ncaab
-Alabama A&M Bulldogs,28.5,2026-12-22 14:45:22,basketball_ncaab
-NC State Wolfpack,-28.5,2026-12-22 14:45:22,basketball_ncaab
-Fairfield Stags,-4.5,2026-12-22 14:45:22,basketball_ncaab
-New Hampshire Wildcats,4.5,2026-12-22 14:45:22,basketball_ncaab
-Kentucky Wildcats,-29.5,2026-12-22 14:45:22,basketball_ncaab
-Sacred Heart Pioneers,29.5,2026-12-22 14:45:22,basketball_ncaab
-Towson Tigers,10.5,2026-12-22 14:45:22,basketball_ncaab
-UCF Knights,-10.5,2026-12-22 14:45:22,basketball_ncaab
-Clemson Tigers,-14.5,2026-12-22 14:45:22,basketball_ncaab
-Colgate Raiders,14.5,2026-12-22 14:45:22,basketball_ncaab
-Davidson Wildcats,-9.5,2026-12-22 14:45:22,basketball_ncaab
-Tenn-Martin Skyhawks,9.5,2026-12-22 14:45:22,basketball_ncaab
-Rice Owls,-12.5,2026-12-22 14:45:22,basketball_ncaab
-Texas Southern Tigers,12.5,2026-12-22 14:45:22,basketball_ncaab
-Colorado Buffaloes,-19.5,2026-12-22 14:45:22,basketball_ncaab
-North Dakota Fighting Hawks,19.5,2026-12-22 14:45:22,basketball_ncaab
-Coppin St Eagles,18.5,2026-12-22 14:45:22,basketball_ncaab
-James Madison Dukes,-18.5,2026-12-22 14:45:22,basketball_ncaab
-Jackson St Tigers,13.5,2026-12-22 14:45:22,basketball_ncaab
-Louisiana Tech Bulldogs,-13.5,2026-12-22 14:45:22,basketball_ncaab
-Binghamton Bearcats,29.5,2026-12-22 14:45:22,basketball_ncaab
-Syracuse Orange,-29.5,2026-12-22 14:45:22,basketball_ncaab
-Brown Bears,5.5,2026-12-22 14:45:22,basketball_ncaab
-Stony Brook Seawolves,-5.5,2026-12-22 14:45:22,basketball_ncaab
-CSU Bakersfield Roadrunners,8.5,2026-12-22 14:45:22,basketball_ncaab
-San Diego Toreros,-8.5,2026-12-22 14:45:22,basketball_ncaab
-Liberty Flames,-25.5,2026-12-22 14:45:22,basketball_ncaab
-Maryland-Eastern Shore Hawks,25.5,2026-12-22 14:45:22,basketball_ncaab
-Miss Valley St Delta Devils,34.5,2026-12-22 14:45:22,basketball_ncaab
-Ohio State Buckeyes,-34.5,2026-12-22 14:45:22,basketball_ncaab
-North Carolina Central Eagles,27.5,2026-12-22 14:45:22,basketball_ncaab
-South Carolina Gamecocks,-27.5,2026-12-22 14:45:22,basketball_ncaab
-Ole Miss Rebels,-26.5,2026-12-22 14:45:22,basketball_ncaab
-Southern Miss Golden Eagles,26.5,2026-12-22 14:45:22,basketball_ncaab
-Presbyterian Blue Hose,18.5,2026-12-22 14:45:22,basketball_ncaab
-Wake Forest Demon Deacons,-18.5,2026-12-22 14:45:22,basketball_ncaab
-UCLA Bruins,-29.5,2026-12-22 14:45:22,basketball_ncaab
-UC Riverside Highlanders,29.5,2026-12-22 14:45:22,basketball_ncaab
-Long Beach St 49ers,-1.5,2026-12-22 14:45:22,basketball_ncaab
-Portland Pilots,1.5,2026-12-22 14:45:22,basketball_ncaab
-American Eagles,4.5,2026-12-22 14:45:22,basketball_ncaab
-Pennsylvania Quakers,-4.5,2026-12-22 14:45:22,basketball_ncaab
-Bethune-Cookman Wildcats,21.5,2026-12-22 14:45:22,basketball_ncaab
-Florida St Seminoles,-21.5,2026-12-22 14:45:22,basketball_ncaab
-Buffalo Bulls,6.5,2026-12-22 14:45:22,basketball_ncaab
-Rhode Island Rams,-6.5,2026-12-22 14:45:22,basketball_ncaab
-California Golden Bears,-16.5,2026-12-22 14:45:22,basketball_ncaab
-Northeastern Huskies,16.5,2026-12-22 14:45:22,basketball_ncaab
-Charlotte 49ers,-14.5,2026-12-22 14:45:22,basketball_ncaab
-North Carolina A&T Aggies,14.5,2026-12-22 14:45:22,basketball_ncaab
-Drexel Dragons,-6.5,2026-12-22 14:45:22,basketball_ncaab
-Norfolk St Spartans,6.5,2026-12-22 14:45:22,basketball_ncaab
-Indiana St Sycamores,32.5,2026-12-22 14:45:22,basketball_ncaab
-Kansas Jayhawks,-32.5,2026-12-22 14:45:22,basketball_ncaab
-LIU Sharks,28.5,2026-12-22 14:45:22,basketball_ncaab
-San Diego St Aztecs,-28.5,2026-12-22 14:45:22,basketball_ncaab
-Louisiana Ragin' Cajuns,27.5,2026-12-22 14:45:22,basketball_ncaab
-LSU Tigers,-27.5,2026-12-22 14:45:22,basketball_ncaab
-Loyola Marymount Lions,6.5,2026-12-22 14:45:22,basketball_ncaab
-Wyoming Cowboys,-6.5,2026-12-22 14:45:22,basketball_ncaab
-Michigan St Spartans,-26.5,2026-12-22 14:45:22,basketball_ncaab
-Oakland Golden Grizzlies,26.5,2026-12-22 14:45:22,basketball_ncaab
-Western Carolina Catamounts,1.5,2026-12-22 14:45:22,basketball_ncaab
-Wofford Terriers,-1.5,2026-12-22 14:45:22,basketball_ncaab
-Providence Friars,1.5,2026-12-22 14:45:22,basketball_ncaab
-Villanova Wildcats,-1.5,2026-12-22 14:45:22,basketball_ncaab
-Arkansas Razorbacks,-28.5,2026-12-22 14:45:22,basketball_ncaab
-Central Michigan Chippewas,28.5,2026-12-22 14:45:22,basketball_ncaab
-Boston College Eagles,-23.5,2026-12-22 14:45:22,basketball_ncaab
-Stonehill Skyhawks,23.5,2026-12-22 14:45:22,basketball_ncaab
-Bryant Bulldogs,18.5,2026-12-22 14:45:22,basketball_ncaab
-George Mason Patriots,-18.5,2026-12-22 14:45:22,basketball_ncaab
-Charleston Cougars,2.5,2026-12-22 14:45:22,basketball_ncaab
-South Florida Bulls,-2.5,2026-12-22 14:45:22,basketball_ncaab
-Chattanooga Mocs,-3.5,2026-12-22 14:45:22,basketball_ncaab
-Samford Bulldogs,3.5,2026-12-22 14:45:22,basketball_ncaab
-Cincinnati Bearcats,-30.5,2026-12-22 14:45:22,basketball_ncaab
-Marist Red Foxes,30.5,2026-12-22 14:45:22,basketball_ncaab
-Drake Bulldogs,-3.5,2026-12-22 14:45:22,basketball_ncaab
-Southern Illinois Salukis,3.5,2026-12-22 14:45:22,basketball_ncaab
-East Tennessee St Buccaneers,-1.5,2026-12-22 14:45:22,basketball_ncaab
-Furman Paladins,1.5,2026-12-22 14:45:22,basketball_ncaab
-Elon Phoenix,-1.5,2026-12-22 14:45:22,basketball_ncaab
-Radford Highlanders,1.5,2026-12-22 14:45:22,basketball_ncaab
-Fairleigh Dickinson Knights,36.5,2026-12-22 14:45:22,basketball_ncaab
-Indiana Hoosiers,-36.5,2026-12-22 14:45:22,basketball_ncaab
-Fresno St Bulldogs,5.5,2026-12-22 14:45:22,basketball_ncaab
-UC Santa Barbara Gauchos,-5.5,2026-12-22 14:45:22,basketball_ncaab
-Georgia Tech Yellow Jackets,-10.5,2026-12-22 14:45:22,basketball_ncaab
-Longwood Lancers,10.5,2026-12-22 14:45:22,basketball_ncaab
-Miami (OH) RedHawks,-3.5,2026-12-22 14:45:22,basketball_ncaab
-Wright St Raiders,3.5,2026-12-22 14:45:22,basketball_ncaab
-Morgan St Bears,34.5,2026-12-22 14:45:22,basketball_ncaab
-VCU Rams,-34.5,2026-12-22 14:45:22,basketball_ncaab
-Penn State Nittany Lions,1.5,2026-12-22 14:45:22,basketball_ncaab
-Saint Joseph's Hawks,-1.5,2026-12-22 14:45:22,basketball_ncaab
-Princeton Tigers,-1.5,2026-12-22 14:45:22,basketball_ncaab
-Temple Owls,1.5,2026-12-22 14:45:22,basketball_ncaab
-Mercer Bears,13.5,2026-12-22 14:45:22,basketball_ncaab
-Tennessee Tech Golden Eagles,-13.5,2026-12-22 14:45:22,basketball_ncaab
-San José St Spartans,-7.5,2026-12-22 14:45:22,basketball_ncaab
-UC San Diego Tritons,7.5,2026-12-22 14:45:22,basketball_ncaab
-Arkansas-Little Rock Trojans,16.5,2026-12-22 14:45:22,basketball_ncaab
-Memphis Tigers,-16.5,2026-12-22 14:45:22,basketball_ncaab
-Canisius Golden Griffins,35.5,2026-12-22 14:45:22,basketball_ncaab
-DePaul Blue Demons,-35.5,2026-12-22 14:45:22,basketball_ncaab
-Chicago St Cougars,30.5,2026-12-22 14:45:22,basketball_ncaab
-Missouri Tigers,-30.5,2026-12-22 14:45:22,basketball_ncaab
-Fort Wayne Mastodons,25.5,2026-12-22 14:45:22,basketball_ncaab
-Wisconsin Badgers,-25.5,2026-12-22 14:45:22,basketball_ncaab
-Grand Canyon Antelopes,-28.5,2026-12-22 14:45:22,basketball_ncaab
-UMBC Retrievers,28.5,2026-12-22 14:45:22,basketball_ncaab
-Houston Christian Huskies,24.5,2026-12-22 14:45:22,basketball_ncaab
-TCU Horned Frogs,-24.5,2026-12-22 14:45:22,basketball_ncaab
-St. Thomas (MN) Tommies,10.5,2026-12-22 14:45:22,basketball_ncaab
-Stanford Cardinal,-10.5,2026-12-22 14:45:22,basketball_ncaab
-Auburn Tigers,-31.5,2026-12-22 14:45:22,basketball_ncaab
-Lehigh Mountain Hawks,31.5,2026-12-22 14:45:22,basketball_ncaab
-Creighton Bluejays,4.5,2026-12-22 14:45:22,basketball_ncaab
-Xavier Musketeers,-4.5,2026-12-22 14:45:22,basketball_ncaab
-Oklahoma Sooners,3.5,2026-12-22 14:45:22,basketball_ncaab
-SMU Mustangs,-3.5,2026-12-22 14:45:22,basketball_ncaab
-BYU Cougars,-27.5,2026-12-22 14:45:22,basketball_ncaab
-La Salle Explorers,27.5,2026-12-22 14:45:22,basketball_ncaab
-Evansville Purple Aces,10.5,2026-12-22 14:45:22,basketball_ncaab
-Valparaiso Beacons,-10.5,2026-12-22 14:45:22,basketball_ncaab
-Harvard Crimson,17.5,2026-12-22 14:45:22,basketball_ncaab
-Saint Mary's Gaels,-17.5,2026-12-22 14:45:22,basketball_ncaab
-Southern Utah Thunderbirds,14.5,2026-12-22 14:45:22,basketball_ncaab
-Utah Utes,-14.5,2026-12-22 14:45:22,basketball_ncaab
-CSU Northridge Matadors,-6.5,2026-12-22 14:45:22,basketball_ncaab
-North Dakota St Bison,6.5,2026-12-22 14:45:22,basketball_ncaab
-Cal Poly Mustangs,11.5,2026-12-22 14:45:22,basketball_ncaab
-UNLV Rebels,-11.5,2026-12-22 14:45:22,basketball_ncaab
-Eastern Washington Eagles,4.5,2026-12-22 14:45:22,basketball_ncaab
-Washington St Cougars,-4.5,2026-12-22 14:45:22,basketball_ncaab
-Pacific Tigers,-2.5,2026-12-22 14:45:22,basketball_ncaab
-Sacramento St Hornets,2.5,2026-12-22 14:45:22,basketball_ncaab
-Seattle Redhawks,-15.5,2026-12-22 14:45:22,basketball_ncaab
-UC Davis Aggies,15.5,2026-12-22 14:45:22,basketball_ncaab
-USC Trojans,-21.5,2026-12-22 14:45:22,basketball_ncaab
-Western Michigan Broncos,21.5,2026-12-22 14:45:22,basketball_ncaab
-Alabama St Hornets,21.5,2026-12-22 14:45:22,basketball_ncaab
-Hawai'i Rainbow Warriors,-21.5,2026-12-22 14:45:22,basketball_ncaab
-Houston Texans,-7.0,2026-12-22 14:45:22,americanfootball_nfl
-Philadelphia Eagles,7.0,2026-12-22 14:45:22,americanfootball_nfl
-Chicago Bears,-3.5,2026-12-22 14:45:22,americanfootball_nfl
-Green Bay Packers,3.5,2026-12-22 14:45:22,americanfootball_nfl
-Buffalo Bills,-3.0,2026-12-22 14:45:22,americanfootball_nfl
-Denver Broncos,3.0,2026-12-22 14:45:22,americanfootball_nfl
-Los Angeles Rams,3.5,2026-12-22 14:45:22,americanfootball_nfl
-Seattle Seahawks,-3.5,2026-12-22 14:45:22,americanfootball_nfl
-Cincinnati Bengals,-7.5,2026-12-22 14:45:22,americanfootball_nfl
-Indianapolis Colts,7.5,2026-12-22 14:45:22,americanfootball_nfl
-Minnesota Vikings,-6.5,2026-12-22 14:45:22,americanfootball_nfl
-Washington Commanders,6.5,2026-12-22 14:45:22,americanfootball_nfl
-Arizona Cardinals,6.5,2026-12-22 14:45:22,americanfootball_nfl
-New Orleans Saints,-6.5,2026-12-22 14:45:22,americanfootball_nfl
-Atlanta Falcons,3.0,2026-12-22 14:45:22,americanfootball_nfl
-Tampa Bay Buccaneers,-3.0,2026-12-22 14:45:22,americanfootball_nfl
-Baltimore Ravens,-2.5,2026-12-22 14:45:22,americanfootball_nfl
-Cleveland Browns,2.5,2026-12-22 14:45:22,americanfootball_nfl
-Carolina Panthers,-3.0,2026-12-22 14:45:22,americanfootball_nfl
-Pittsburgh Steelers,3.0,2026-12-22 14:45:22,americanfootball_nfl
-Los Angeles Chargers,-3.5,2026-12-22 14:45:22,americanfootball_nfl
-Miami Dolphins,3.5,2026-12-22 14:45:22,americanfootball_nfl
-New England Patriots,2.5,2026-12-22 14:45:22,americanfootball_nfl
-New York Jets,-2.5,2026-12-22 14:45:22,americanfootball_nfl
-Las Vegas Raiders,-2.5,2026-12-22 14:45:22,americanfootball_nfl
-Tennessee Titans,2.5,2026-12-22 14:45:22,americanfootball_nfl
-Kansas City Chiefs,3.0,2026-12-22 14:45:22,americanfootball_nfl
-San Francisco 49ers,-3.0,2026-12-22 14:45:22,americanfootball_nfl
-Dallas Cowboys,3.5,2026-12-22 14:45:22,americanfootball_nfl
-Jacksonville Jaguars,-3.5,2026-12-22 14:45:22,americanfootball_nfl
-Detroit Lions,-5.5,2026-12-22 14:45:22,americanfootball_nfl
-New York Giants,5.5,2026-12-22 14:45:22,americanfootball_nfl
-New Jersey Devils,1.62,2026-12-22 14:45:22,icehockey_nhl
-New York Rangers,2.32,2026-12-22 14:45:22,icehockey_nhl
-Boston Bruins,1.88,2026-12-22 14:45:22,icehockey_nhl
-New York Islanders,1.94,2026-12-22 14:45:22,icehockey_nhl
-Detroit Red Wings,1.65,2026-12-22 14:45:22,icehockey_nhl
-Toronto Maple Leafs,2.28,2026-12-22 14:45:22,icehockey_nhl
-Buffalo Sabres,1.83,2026-12-22 14:45:22,icehockey_nhl
-Pittsburgh Penguins,2.0,2026-12-22 14:45:22,icehockey_nhl
-Columbus Blue Jackets,2.4,2026-12-22 14:45:22,icehockey_nhl
-Montréal Canadiens,1.59,2026-12-22 14:45:22,icehockey_nhl
-St Louis Blues,2.9,2026-12-22 14:45:22,icehockey_nhl
-Tampa Bay Lightning,1.43,2026-12-22 14:45:22,icehockey_nhl
-Los Angeles Kings,2.6,2026-12-22 14:45:22,icehockey_nhl
-Minnesota Wild,1.52,2026-12-22 14:45:22,icehockey_nhl
-Nashville Predators,1.62,2026-12-22 14:45:22,icehockey_nhl
-Winnipeg Jets,2.34,2026-12-22 14:45:22,icehockey_nhl
-Calgary Flames,2.9,2026-12-22 14:45:22,icehockey_nhl
-Dallas Stars,1.43,2026-12-22 14:45:22,icehockey_nhl
-Anaheim Ducks,2.0,2026-12-22 14:45:22,icehockey_nhl
-Vegas Golden Knights,1.83,2026-12-22 14:45:22,icehockey_nhl
-San Jose Sharks,1.82,2026-12-22 14:45:22,icehockey_nhl
-Seattle Kraken,2.02,2026-12-22 14:45:22,icehockey_nhl
+Atlanta Hawks,-1.5,2026-12-23 14:36:20,basketball_nba
+Detroit Pistons,1.5,2026-12-23 14:36:20,basketball_nba
+Charlotte Hornets,3.5,2026-12-23 14:36:20,basketball_nba
+Orlando Magic,-3.5,2026-12-23 14:36:20,basketball_nba
+Cleveland Cavaliers,-7.5,2026-12-23 14:36:20,basketball_nba
+Washington Wizards,7.5,2026-12-23 14:36:20,basketball_nba
+Boston Celtics,-9.5,2026-12-23 14:36:20,basketball_nba
+Portland Trail Blazers,9.5,2026-12-23 14:36:20,basketball_nba
+Brooklyn Nets,11.5,2026-12-23 14:36:20,basketball_nba
+San Antonio Spurs,-11.5,2026-12-23 14:36:20,basketball_nba
+Chicago Bulls,8.5,2026-12-23 14:36:20,basketball_nba
+Miami Heat,-8.5,2026-12-23 14:36:20,basketball_nba
+Houston Rockets,-5.5,2026-12-23 14:36:20,basketball_nba
+Philadelphia 76ers,5.5,2026-12-23 14:36:20,basketball_nba
+New York Knicks,-7.5,2026-12-23 14:36:20,basketball_nba
+Utah Jazz,7.5,2026-12-23 14:36:20,basketball_nba
+Memphis Grizzlies,-6.5,2026-12-23 14:36:20,basketball_nba
+Toronto Raptors,6.5,2026-12-23 14:36:20,basketball_nba
+Milwaukee Bucks,10.5,2026-12-23 14:36:20,basketball_nba
+Minnesota Timberwolves,-10.5,2026-12-23 14:36:20,basketball_nba
+New Orleans Pelicans,-1.5,2026-12-23 14:36:20,basketball_nba
+Oklahoma City Thunder,1.5,2026-12-23 14:36:20,basketball_nba
+Indiana Pacers,2.5,2026-12-23 14:36:20,basketball_nba
+Phoenix Suns,-2.5,2026-12-23 14:36:20,basketball_nba
+Dallas Mavericks,-5.5,2026-12-23 14:36:20,basketball_nba
+Sacramento Kings,5.5,2026-12-23 14:36:20,basketball_nba
+Denver Nuggets,4.5,2026-12-23 14:36:20,basketball_nba
+Los Angeles Lakers,-4.5,2026-12-23 14:36:20,basketball_nba
+Golden State Warriors,-4.5,2026-12-23 14:36:20,basketball_nba
+Los Angeles Clippers,4.5,2026-12-23 14:36:20,basketball_nba
+New York Knicks,3.5,2026-12-23 14:36:20,basketball_nba
+San Antonio Spurs,-3.5,2026-12-23 14:36:20,basketball_nba
+Boston Celtics,-6.5,2026-12-23 14:36:20,basketball_nba
+Miami Heat,6.5,2026-12-23 14:36:20,basketball_nba
+Los Angeles Lakers,-7.5,2026-12-23 14:36:20,basketball_nba
+Philadelphia 76ers,7.5,2026-12-23 14:36:20,basketball_nba
+Minnesota Timberwolves,-4.5,2026-12-23 14:36:20,basketball_nba
+Oklahoma City Thunder,4.5,2026-12-23 14:36:20,basketball_nba
+Denver Nuggets,-1.5,2026-12-23 14:36:20,basketball_nba
+Golden State Warriors,1.5,2026-12-23 14:36:20,basketball_nba
+NJIT Highlanders,3.5,2026-12-23 14:36:20,basketball_ncaab
+Wagner Seahawks,-3.5,2026-12-23 14:36:20,basketball_ncaab
+Ohio Bobcats,-6.5,2026-12-23 14:36:20,basketball_ncaab
+Robert Morris Colonials,6.5,2026-12-23 14:36:20,basketball_ncaab
+Georgetown Hoyas,13.5,2026-12-23 14:36:20,basketball_ncaab
+UConn Huskies,-13.5,2026-12-23 14:36:20,basketball_ncaab
+Boise State Broncos,3.5,2026-12-23 14:36:20,basketball_ncaab
+New Mexico Lobos,-3.5,2026-12-23 14:36:20,basketball_ncaab
+Butler Bulldogs,7.5,2026-12-23 14:36:20,basketball_ncaab
+Marquette Golden Eagles,-7.5,2026-12-23 14:36:20,basketball_ncaab
+Oregon St Beavers,-2.5,2026-12-23 14:36:20,basketball_ncaab
+Santa Clara Broncos,2.5,2026-12-23 14:36:20,basketball_ncaab
+Dayton Flyers,-16.5,2026-12-23 14:36:20,basketball_ncaab
+SE Louisiana Lions,16.5,2026-12-23 14:36:20,basketball_ncaab
+Arizona St Sun Devils,-20.5,2026-12-23 14:36:20,basketball_ncaab
+Idaho Vandals,20.5,2026-12-23 14:36:20,basketball_ncaab
+Seton Hall Pirates,8.5,2026-12-23 14:36:20,basketball_ncaab
+St. John's Red Storm,-8.5,2026-12-23 14:36:20,basketball_ncaab
+Houston Texans,-7.0,2026-12-23 14:36:20,americanfootball_nfl
+Philadelphia Eagles,7.0,2026-12-23 14:36:20,americanfootball_nfl
+Chicago Bears,-3.5,2026-12-23 14:36:20,americanfootball_nfl
+Green Bay Packers,3.5,2026-12-23 14:36:20,americanfootball_nfl
+Buffalo Bills,-3.0,2026-12-23 14:36:20,americanfootball_nfl
+Denver Broncos,3.0,2026-12-23 14:36:20,americanfootball_nfl
+Los Angeles Rams,3.5,2026-12-23 14:36:20,americanfootball_nfl
+Seattle Seahawks,-3.5,2026-12-23 14:36:20,americanfootball_nfl
+Cincinnati Bengals,-7.5,2026-12-23 14:36:20,americanfootball_nfl
+Indianapolis Colts,7.5,2026-12-23 14:36:20,americanfootball_nfl
+Minnesota Vikings,-6.5,2026-12-23 14:36:20,americanfootball_nfl
+Washington Commanders,6.5,2026-12-23 14:36:20,americanfootball_nfl
+Arizona Cardinals,6.5,2026-12-23 14:36:20,americanfootball_nfl
+New Orleans Saints,-6.5,2026-12-23 14:36:20,americanfootball_nfl
+Atlanta Falcons,3.0,2026-12-23 14:36:20,americanfootball_nfl
+Tampa Bay Buccaneers,-3.0,2026-12-23 14:36:20,americanfootball_nfl
+Baltimore Ravens,-2.5,2026-12-23 14:36:20,americanfootball_nfl
+Cleveland Browns,2.5,2026-12-23 14:36:20,americanfootball_nfl
+Carolina Panthers,-3.0,2026-12-23 14:36:20,americanfootball_nfl
+Pittsburgh Steelers,3.0,2026-12-23 14:36:20,americanfootball_nfl
+Los Angeles Chargers,-3.5,2026-12-23 14:36:20,americanfootball_nfl
+Miami Dolphins,3.5,2026-12-23 14:36:20,americanfootball_nfl
+New England Patriots,2.5,2026-12-23 14:36:20,americanfootball_nfl
+New York Jets,-2.5,2026-12-23 14:36:20,americanfootball_nfl
+Las Vegas Raiders,-2.5,2026-12-23 14:36:20,americanfootball_nfl
+Tennessee Titans,2.5,2026-12-23 14:36:20,americanfootball_nfl
+Kansas City Chiefs,3.0,2026-12-23 14:36:20,americanfootball_nfl
+San Francisco 49ers,-3.0,2026-12-23 14:36:20,americanfootball_nfl
+Dallas Cowboys,3.5,2026-12-23 14:36:20,americanfootball_nfl
+Jacksonville Jaguars,-3.5,2026-12-23 14:36:20,americanfootball_nfl
+Detroit Lions,-5.5,2026-12-23 14:36:20,americanfootball_nfl
+New York Giants,5.5,2026-12-23 14:36:20,americanfootball_nfl
+Baltimore Ravens,7.0,2026-12-23 14:36:20,americanfootball_nfl
+Cincinnati Bengals,-7.0,2026-12-23 14:36:20,americanfootball_nfl
+Jacksonville Jaguars,-7.5,2026-12-23 14:36:20,americanfootball_nfl
+Washington Commanders,7.5,2026-12-23 14:36:20,americanfootball_nfl
+Kansas City Chiefs,-8.5,2026-12-23 14:36:20,americanfootball_nfl
+Los Angeles Chargers,8.5,2026-12-23 14:36:20,americanfootball_nfl
+Atlanta Falcons,-1.5,2026-12-23 14:36:20,americanfootball_nfl
+New Orleans Saints,1.5,2026-12-23 14:36:20,americanfootball_nfl
+Buffalo Bills,-16.5,2026-12-23 14:36:20,americanfootball_nfl
+Miami Dolphins,16.5,2026-12-23 14:36:20,americanfootball_nfl
+Carolina Panthers,3.5,2026-12-23 14:36:20,americanfootball_nfl
+Seattle Seahawks,-3.5,2026-12-23 14:36:20,americanfootball_nfl
+Cleveland Browns,-5.5,2026-12-23 14:36:20,americanfootball_nfl
+Indianapolis Colts,5.5,2026-12-23 14:36:20,americanfootball_nfl
+Dallas Cowboys,-2.5,2026-12-23 14:36:20,americanfootball_nfl
+New York Giants,2.5,2026-12-23 14:36:20,americanfootball_nfl
+Los Angeles Rams,-4.5,2026-12-23 14:36:20,americanfootball_nfl
+Tampa Bay Buccaneers,4.5,2026-12-23 14:36:20,americanfootball_nfl
+Minnesota Vikings,-3.5,2026-12-23 14:36:20,americanfootball_nfl
+New York Jets,3.5,2026-12-23 14:36:20,americanfootball_nfl
+Pittsburgh Steelers,-1.5,2026-12-23 14:36:20,americanfootball_nfl
+Tennessee Titans,1.5,2026-12-23 14:36:20,americanfootball_nfl
+Arizona Cardinals,3.0,2026-12-23 14:36:20,americanfootball_nfl
+Las Vegas Raiders,-3.0,2026-12-23 14:36:20,americanfootball_nfl
+Philadelphia Eagles,15.5,2026-12-23 14:36:20,americanfootball_nfl
+San Francisco 49ers,-15.5,2026-12-23 14:36:20,americanfootball_nfl
+Chicago Bears,-3.5,2026-12-23 14:36:20,americanfootball_nfl
+Detroit Lions,3.5,2026-12-23 14:36:20,americanfootball_nfl
+Denver Broncos,-3.5,2026-12-23 14:36:20,americanfootball_nfl
+New England Patriots,3.5,2026-12-23 14:36:20,americanfootball_nfl
+Green Bay Packers,-4.5,2026-12-23 14:36:20,americanfootball_nfl
+Houston Texans,4.5,2026-12-23 14:36:20,americanfootball_nfl
